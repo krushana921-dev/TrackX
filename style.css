@@ -833,3 +833,277 @@ a {
   display: flex;
   gap: 5px;
 }
+
+@media (max-width: 960px) {
+  .auth-section {
+    padding: 1.5rem;
+  }
+
+  .auth-card {
+    height: auto;
+    min-height: 500px;
+    gap: 30px;
+  }
+
+  .auth-card-form-login,
+  .auth-card-form-signup {
+    width: 100%;
+    max-width: 500px;
+    min-width: 0;
+    flex: 1;
+  }
+
+  .form-input-first-name,
+  .form-input-last-name {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .auth-card-visual {
+    max-width: 260px;
+    background-position: center 20%;
+  }
+
+  .auth-form-title-login {
+    font-size: 2.5rem;
+  }
+
+  .auth-form-title-signup {
+    font-size: 2.15rem;
+  }
+
+  .auth-social-line-login,
+  .auth-social-line-signup {
+    width: auto;
+    max-width: none;
+    flex: 1;
+  }
+
+  .auth-social-label-text {
+    white-space: nowrap;
+  }
+
+  .auth-social-providers-login {
+    gap: 30px;
+  }
+
+  .auth-social-providers-signup {
+    gap: 15px;
+  }
+}
+
+@media (max-width: 768px) {
+  .page-login,
+  .page-signup {
+    overflow-x: clip;
+  }
+
+  .auth-section {
+    padding: 1.5rem 1.25rem;
+  }
+
+  .auth-card {
+    flex-direction: column;
+    height: auto;
+    min-height: 0;
+    max-width: 520px;
+    border-radius: 40px;
+    gap: 24px;
+    padding: 20px;
+  }
+
+  .auth-card-visual {
+    width: 100%;
+    max-width: 100%;
+    height: 220px;
+    border-radius: 28px;
+    background-position: center 18%;
+  }
+
+  .auth-card-form-login,
+  .auth-card-form-signup {
+    max-width: 100%;
+    flex: none;
+  }
+
+  .auth-form-name-row {
+    gap: 15px;
+  }
+
+  .form-input-email,
+  .form-input-password,
+  .auth-form-submit,
+  .auth-social-providers-signup {
+    max-width: 100%;
+  }
+
+  .auth-form-title-login {
+    font-size: 2.2rem;
+  }
+
+  .auth-form-title-signup {
+    font-size: 2rem;
+  }
+
+  .auth-form-submit-text {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .auth-social-providers-login {
+    gap: 20px;
+  }
+
+  .social-button {
+    max-width: none;
+    flex: 1;
+    gap: 8px;
+  }
+
+  .social-button-icon {
+    flex-shrink: 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .page-login .site-nav,
+  .page-signup .site-nav {
+    padding: 12px 15px;
+  }
+
+  .auth-section {
+    padding: 1rem 0.75rem;
+  }
+
+  .auth-card {
+    border-radius: 28px;
+    padding: 16px;
+    gap: 16px;
+  }
+
+  .auth-card-visual {
+    height: 170px;
+    border-radius: 20px;
+    background-position: center 18%;
+  }
+
+  .auth-logo {
+    height: 40px;
+  }
+
+  .auth-logo-image {
+    height: 40px;
+    max-width: 52px;
+  }
+
+  .auth-form-title-login {
+    font-size: 1.7rem;
+  }
+
+  .auth-form-title-signup {
+    font-size: 1.55rem;
+  }
+
+  .auth-form-subtitle-login {
+    font-size: 0.8rem;
+    padding-left: 0;
+  }
+
+  .auth-form-subtitle-signup {
+    font-size: 0.8rem;
+  }
+
+  .auth-form-name-row {
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 15px;
+  }
+
+  .form-input {
+    height: 44px;
+    padding: 12px 14px;
+    font-size: 0.9rem;
+  }
+
+  .form-input-email,
+  .form-input-password {
+    margin-top: 12px;
+  }
+
+  .auth-options {
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 12px;
+    font-size: 0.8rem;
+  }
+
+  .auth-options-remember {
+    align-items: center;
+  }
+
+  .auth-form-terms {
+    font-size: 0.8rem;
+    margin-top: 12px;
+  }
+
+  .auth-form-submit {
+    height: 44px;
+    border-radius: 16px;
+    margin-top: 14px;
+  }
+
+  .auth-form-switch-login {
+    margin-top: 12px;
+    font-size: 0.85rem;
+    text-align: center;
+  }
+
+  .auth-form-switch-signup {
+    margin-top: 8px;
+    font-size: 0.8rem;
+    text-align: center;
+  }
+
+  .auth-social-signup {
+    margin-top: 10px;
+  }
+
+  .auth-social-divider-login {
+    margin-top: 12px;
+  }
+
+  .auth-social-label-login,
+  .auth-social-label-signup {
+    font-size: 0.8rem;
+  }
+
+  .auth-social-providers-login,
+  .auth-social-providers-signup {
+    gap: 12px;
+    margin-top: 8px;
+  }
+
+  .social-button {
+    height: 44px;
+    font-size: 0.9rem;
+  }
+
+  .social-button-icon-google,
+  .social-button-icon-apple {
+    height: 24px;
+    max-width: 24px;
+  }
+}
+
+@media (max-width: 430px) {
+  .page-login .nav-link-secondary {
+    display: inline-flex;
+    height: 25px;
+    width: 90px;
+    font-size: 0.86rem;
+    border-radius: 15px;
+  }
+}
