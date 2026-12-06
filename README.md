@@ -2,14 +2,14 @@
 
 Building TrackX, a productivity platform focused on execution tracking, goal management, and personal growth.
 
-This repository currently contains Version 0.1 of TrackX.
+This repository currently contains Version 0.3 of TrackX.
 
 ## Built With
 
 * HTML5
 * CSS3
 
-## Current Status (v0.1)
+## Current Status (v0.3)
 
 ### Implemented
 
@@ -18,15 +18,18 @@ This repository currently contains Version 0.1 of TrackX.
 * Basic Animated CTA Buttons
 * Login Page UI
 * Sign Up Page UI
+* Responsive Login Page
+* Responsive Sign Up Page
 
-## Next Version Plan (v0.3)
+## Next Version Plan (v0.4)
 
-### Frontend
+### JavaScript Integration
 
-* Login Page Responsive
-* Sign Up Page Responsive
+* Basic Form Validation
+* Interactive Buttons and Form Feedback
+* Password Visibility Toggle
 
-*Note: These pages will be frontend-only for now.*
+*Note: Login and Sign Up are currently frontend-only. User authentication and database integration are not implemented yet.*
 
 ## Future Plans
 
